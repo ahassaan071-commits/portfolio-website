@@ -1,0 +1,315 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Navbar */
+nav {
+    background-color: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    color: darkblue;
+    font-size: 40px;
+}
+
+.hero p {
+    color: black;
+    font-size: 22px;
+}
+
+/* Button */
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* About */
+.about {
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    border: 3px solid blue;
+    border-radius: 10px;
+}
+
+/* Box */
+.box {
+    width: 300px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px gray;
+}
+
+/* Skills */
+ul {
+    width: 300px;
+    margin: 20px auto;
+}
+
+/* Bike */
+.bike {
+    display: block;
+    width: 300px;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px gray;
+}
+.box {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h3 {
+    color: darkblue;
+    margin-left: 20px;
+}
+
+li {
+    font-size: 18px;
+    margin: 8px;
+}
+nav {
+    background-color: darkblue;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+.hero {
+    text-align: center;
+    padding: 50px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+.hero h1 {
+    color: darkblue;
+    font-size: 35px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.hero button {
+    background-color: green;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: darkgreen;
+}
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .box {
+        margin: 10px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
+html {
+    scroll-behavior: smooth;
+}
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+section h2,
+section h3 {
+    color: darkblue;
+}
+body {
+    background-color: #f2f2f2;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    line-height: 1.6;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    line-height: 1.6;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: darkblue;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+.project-card button {
+    background-color: darkblue;
+    color: white;
+}
+
+.project-card button:hover {
+    background-color: green;
+}
+.skills-box {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skills-box div {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    font-size: 18px;
+}
+.skills-box div {
+    transition: 0.3s;
+}
+
+.skills-box div:hover {
+    transform: translateY(-8px);
+}
+.box {
+    width: 300px;
+    padding: 20px;
+    margin: 20px auto;
+    border: 2px solid black;
+    box-shadow: 5px 5px 10px gray;
+    background-color: white;
+}
+h3 {
+    text-align: center;
+    color: darkblue;
+    font-size: 30px;
+}
+
+.project-card h4 {
+    color: green;
+    font-size: 22px;
+}
+
+.project-card p {
+    color: #333;
+    font-size: 18px;
+    line-height: 1.5;
+}
